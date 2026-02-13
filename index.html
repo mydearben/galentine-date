@@ -1,0 +1,51 @@
+<div class="box">
+  <h2>Galentine Date？</h2>
+  <p>📍 KH Lakeside Cafe</p>
+  <p>🕛 12:00 PM</p>
+  <p>Your bestie who has known you longer than your bf do💕</p>
+
+  <button class="yes" onclick="alert('See you at 12pm💖')">YES</button>
+  <button class="no" id="noBtn">NO</button>
+</div>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#ffe6f2;
+  font-family:Arial;
+  text-align:center;
+}
+.box{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+button{
+  margin:10px;
+  padding:10px 25px;
+  border-radius:20px;
+  border:none;
+  cursor:pointer;
+}
+.yes{
+  background:hotpink;
+  color:white;
+}
+.no{
+  background:lightgray;
+  position:absolute;
+}
+</style>
+
+<script>
+const noBtn=document.getElementById("noBtn");
+noBtn.addEventListener("mouseover",function(){
+  noBtn.style.top=Math.random()*window.innerHeight+"px";
+  noBtn.style.left=Math.random()*window.innerWidth+"px";
+});
+</script>
